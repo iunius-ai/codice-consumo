@@ -5,6 +5,7 @@ allegati/allegato-ii-bis.txt	all_allegato-ii-bis	https://www.normattiva.it/uri-r
 allegati/allegato-ii-quater.txt	all_allegato-ii-quater	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206
 allegati/allegato-ii-quinquies.txt	all_allegato-ii-quinquies	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206
 allegati/allegato-ii-septies.txt	all_allegato-ii-septies	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206
+allegati/allegato-ii-septies-2.txt	all_allegato-ii-septies-2	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206
 allegati/allegato-ii-sexies.txt	all_allegato-ii-sexies	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206
 allegati/allegato-ii-ter.txt	all_allegato-ii-ter	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206
 articoli/0000-0099/art-0001.txt	art_1	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art1
@@ -94,6 +95,7 @@ articoli/0000-0099/art-0063.txt	art_63	https://www.normattiva.it/uri-res/N2Ls?ur
 articoli/0000-0099/art-0064.txt	art_64	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art64
 articoli/0000-0099/art-0065.txt	art_65	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art65
 articoli/0000-0099/art-0065-bis.txt	art_65-bis	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art65bis
+articoli/0000-0099/art-0065-ter.txt	art_65-ter	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art65ter
 articoli/0000-0099/art-0066.txt	art_66	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art66
 articoli/0000-0099/art-0066-bis.txt	art_66-bis	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art66bis
 articoli/0000-0099/art-0066-quater.txt	art_66-quater	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art66quater
@@ -108,12 +110,12 @@ articoli/0000-0099/art-0067-novies.txt	art_67-novies	https://www.normattiva.it/u
 articoli/0000-0099/art-0067-octies.txt	art_67-octies	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art67octies
 articoli/0000-0099/art-0067-quater.txt	art_67-quater	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art67quater
 articoli/0000-0099/art-0067-quaterdecies.txt	art_67-quaterdecies	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art67quaterdecies
-articoli/0000-0099/art-0067-quindecies.txt	art_67-quindecies	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art67quindecies
 articoli/0000-0099/art-0067-quinquies.txt	art_67-quinquies	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art67quinquies
+articoli/0000-0099/art-0067-quinquiesdecies.txt	art_67-quinquiesdecies	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art67quinquiesdecies
 articoli/0000-0099/art-0067-septies.txt	art_67-septies	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art67septies
 articoli/0000-0099/art-0067-septiesdecies.txt	art_67-septiesdecies	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art67septiesdecies
-articoli/0000-0099/art-0067-sexdecies.txt	art_67-sexdecies	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art67sexdecies
 articoli/0000-0099/art-0067-sexies.txt	art_67-sexies	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art67sexies
+articoli/0000-0099/art-0067-sexiesdecies.txt	art_67-sexiesdecies	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art67sexiesdecies
 articoli/0000-0099/art-0067-ter.txt	art_67-ter	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art67ter
 articoli/0000-0099/art-0067-terdecies.txt	art_67-terdecies	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art67terdecies
 articoli/0000-0099/art-0067-undecies.txt	art_67-undecies	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art67undecies
