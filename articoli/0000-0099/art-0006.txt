@@ -3,7 +3,7 @@ Art. 6
 
 1. I prodotti o le confezioni dei prodotti destinati al consumatore, commercializzati sul territorio nazionale, riportano, chiaramente visibili e leggibili, almeno le indicazioni relative:
 a) alla denominazione legale o merceologica del prodotto;
-b) al nome o ragione sociale o marchio e alla sede legale del produttore o di un importatore stabilito nell'Unione europea;
+b) al nome o ragione sociale o marchio e alla sede legale del produttore o di un importatore stabilito nell'Unione europea, nonche' il loro indirizzo postale ed elettronico e, se diverso, l'indirizzo postale o elettronico del punto unico di contatto al quale possono essere contattati;
 c) al Paese di origine se situato fuori dell'Unione europea;
 d) all'eventuale presenza di materiali o sostanze che possono arrecare danno all'uomo, alle cose o all'ambiente;
 e) ai materiali impiegati ed ai metodi di lavorazione ove questi siano determinanti per la qualita' o le caratteristiche merceologiche del prodotto;
