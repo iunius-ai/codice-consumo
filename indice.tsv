@@ -2,6 +2,8 @@ file	unita	normattiva
 allegati/allegato-i.txt	all_allegato-i	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206
 allegati/allegato-ii.txt	all_allegato-ii	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206
 allegati/allegato-ii-bis.txt	all_allegato-ii-bis	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206
+allegati/allegato-ii-decies.txt	all_allegato-ii-decies	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206
+allegati/allegato-ii-novies.txt	all_allegato-ii-novies	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206
 allegati/allegato-ii-octies.txt	all_allegato-ii-octies	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206
 allegati/allegato-ii-quater.txt	all_allegato-ii-quater	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206
 allegati/allegato-ii-quinquies.txt	all_allegato-ii-quinquies	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206
@@ -186,6 +188,16 @@ articoli/0100-0199/art-0124.txt	art_124	https://www.normattiva.it/uri-res/N2Ls?u
 articoli/0100-0199/art-0125.txt	art_125	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art125
 articoli/0100-0199/art-0126.txt	art_126	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art126
 articoli/0100-0199/art-0127.txt	art_127	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art127
+articoli/0100-0199/art-0127-bis.txt	art_127-bis	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art127bis
+articoli/0100-0199/art-0127-decies.txt	art_127-decies	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art127decies
+articoli/0100-0199/art-0127-novies.txt	art_127-novies	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art127novies
+articoli/0100-0199/art-0127-octies.txt	art_127-octies	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art127octies
+articoli/0100-0199/art-0127-quater.txt	art_127-quater	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art127quater
+articoli/0100-0199/art-0127-quinquies.txt	art_127-quinquies	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art127quinquies
+articoli/0100-0199/art-0127-septies.txt	art_127-septies	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art127septies
+articoli/0100-0199/art-0127-sexies.txt	art_127-sexies	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art127sexies
+articoli/0100-0199/art-0127-ter.txt	art_127-ter	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art127ter
+articoli/0100-0199/art-0127-undecies.txt	art_127-undecies	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art127undecies
 articoli/0100-0199/art-0128.txt	art_128	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art128
 articoli/0100-0199/art-0129.txt	art_129	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art129
 articoli/0100-0199/art-0130.txt	art_130	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art130
@@ -214,6 +226,7 @@ articoli/0100-0199/art-0135-undecies.txt	art_135-undecies	https://www.normattiva
 articoli/0100-0199/art-0135-undevicies.txt	art_135-undevicies	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art135undevicies
 articoli/0100-0199/art-0135-vicies.txt	art_135-vicies	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art135vicies
 articoli/0100-0199/art-0135-vicies-bis.txt	art_135-vicies-bis	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art135viciesbis
+articoli/0100-0199/art-0135-vicies-quater.txt	art_135-vicies-quater	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art135viciesquater
 articoli/0100-0199/art-0135-vicies-semel.txt	art_135-vicies-semel	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art135viciessemel
 articoli/0100-0199/art-0135-vicies-ter.txt	art_135-vicies-ter	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art135viciester
 articoli/0100-0199/art-0136.txt	art_136	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art136
